@@ -1,0 +1,113 @@
+.case-image{
+    width: 100px;
+}
+*{
+    font-family: "Roboto", sans-serif;
+}
+.qty-input {
+    max-width: 60px;
+}
+
+.product_data:hover {
+    background: #fafafa;
+    border-radius: 10px;
+}
+/* Navbar Styling */
+.custom-navbar {
+    padding: 12px 0;
+    background: #ffffff !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #222 !important;
+}
+
+.brand-highlight {
+    color: #007bff;
+    font-weight: 700;
+}
+
+/* Nav Links */
+.nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333 !important;
+    padding: 8px 15px !important;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-hover:hover {
+    background-color: #007bff;
+    color: #fff !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    border-radius: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #007bff;
+    color: white;
+}
+/* Carousel images */
+.carousel-inner img {
+    height: 600px;        /* set the desired height */
+    object-fit: cover;    /* cover ensures the image fills container without distortion */
+    width: 100%;          /* full width */
+}
+
+/* Optional: responsive adjustments */
+@media (max-width: 768px) {
+    .carousel-inner img {
+        height: 300px;    /* smaller height for mobile */
+    }
+}
+.order-details label{
+    font: size 12px;
+    font-weight: 700px;
+}
+.order-details div{
+    font: size 14px;
+    padding: 5px !important;
+}
+
+
+footer a.footer-link {
+    color: #fff;
+    transition: 0.3s;
+}
+footer a.footer-link:hover {
+    color: #ffc107;
+    text-decoration: underline;
+}
+
+footer .social-icon {
+    transition: transform 0.3s, color 0.3s;
+}
+footer .social-icon:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+}
+
+footer .payment-icon {
+    transition: transform 0.3s;
+}
+footer .payment-icon:hover {
+    transform: scale(1.1);
+}
+
+
+.carousel-item img {
+    width: 100%;
+    height: auto; /* maintains aspect ratio */
+    object-fit: cover; /* fills container nicely */
+}
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+        object-fit: cover;
+    }
+}

@@ -1,0 +1,20 @@
+.cate-image{
+    width: 100px;
+}
+.header h2{
+    text-align: center;
+    font-weight: bold;
+}
+.table th, .table td {
+    vertical-align: middle;
+    text-align: center;    
+}
+.circle-btn {
+  width: 40px;       /* make width and height equal */
+  height: 40px;
+  border-radius: 50%;
+  display: flex;     /* center the icon/text */
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
